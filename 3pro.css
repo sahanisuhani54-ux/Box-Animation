@@ -1,0 +1,16 @@
+.box{
+    height:400px;
+    width: 400px;
+    border: 16px solid black;
+    border-bottom: solid brown 16px;
+    animation:boxanimation infinite 2s 0s;
+}
+  
+@keyframes boxanimation{
+    0%{
+        transform:matrix(4);
+    }
+    100%{
+        transform:skew(360deg);
+    }
+}
